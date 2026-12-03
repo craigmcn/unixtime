@@ -68,7 +68,6 @@
     "vite": "^8.1.6",
     "jsdom/undici": "^7.30.1",
     "node-gyp/undici": "^6.29.1",
-    "node-gyp/tar": "^8.0.0",
     "source-map-js@npm:^1.2.1": "^1.2.2"
   }
 }
